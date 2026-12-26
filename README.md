@@ -78,7 +78,7 @@
 
 ## 🏆 Github Achievements
 
-<p align="left"> <a href="https://github.com/DiegoFelipe"><img src="https://github-profile-trophy.vercel.app/?username=DiegoFelipe&margin-w=5&theme=radical" alt="Diego Felipe" /></a>
+<p align="left"> <a href="https://github.com/DiiOliiver"><img src="https://github-profile-trophy.vercel.app/?username=DiegoOliveira&margin-w=5&theme=radical" alt="Diego Oliveira" /></a>
 
 
 <br/>
