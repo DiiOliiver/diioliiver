@@ -3,11 +3,6 @@
   <a href="https://instagram.com/diioliiver" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
   <a href="https://www.linkedin.com/in/diioliiver" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
 </div>
-<div>
-  <a href="https://github.com/diioliiver">
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=diioliiver&show_icons=true&theme=react&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diioliiver&layout=compact&theme=react&langs_count=20"/>
-</div> 
 <div style="display: inline_block">
 <h5>Design System</h5>
 <br>
