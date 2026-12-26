@@ -78,7 +78,14 @@
 
 ## 🏆 Github Achievements
 
-<p align="left"> <a href="https://github.com/DiiOliiver"><img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=DiiOliiver&theme=light" alt="Diego Oliveira" /></a>
+<p align="left">
+  <a href="https://github.com/DiiOliiver">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://trophygithubreadmelang.cybee.dpdns.org/?username=DiiOliiver&theme=radical" alt="Diego Oliveira" />
+      <img media="(prefers-color-scheme: dark)" src="https://trophygithubreadmelang.cybee.dpdns.org/?username=DiiOliiver&theme=light" alt="Diego Oliveira" />
+    </picture>
+  </a>
+</p>
 
 
 <br/>
